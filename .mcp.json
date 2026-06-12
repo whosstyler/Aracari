@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aracari": {
+      "command": "/home/tyler/x64/build/aracari-mcp",
+      "args": []
+    }
+  }
+}

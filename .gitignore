@@ -1,0 +1,11 @@
+/build/
+/out/
+*.o
+*.obj
+*.a
+*.so
+compile_commands.json
+.cache/
+.DS_Store
+*.swp
+imgui.ini
